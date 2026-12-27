@@ -6,5 +6,3 @@ Dosyalar
 - `pet_siniflandirma.py` — Sınıflandırma akışı / model kodu
 - `Tahmin_modeli.pdf` — Proje özeti ve değerlendirme raporu (kişisel/ders bilgileri çıkarılmıştır)
 
-Not
-Büyük ağırlık dosyaları depo boyutunu şişirmemek için eklenmemiştir.
