@@ -4,5 +4,5 @@ Kedi ve köpek türlerini ayırt etmek için hazırladığım sınıflandırma �
 
 Dosyalar
 - `pet_siniflandirma.py` — Sınıflandırma akışı / model kodu
-- `Tahmin_modeli.pdf` — Proje özeti ve değerlendirme raporu (kişisel/ders bilgileri çıkarılmıştır)
+- `Tahmin_modeli.odg` — Proje özeti ve değerlendirme raporu (kişisel/ders bilgileri çıkarılmıştır)
 
